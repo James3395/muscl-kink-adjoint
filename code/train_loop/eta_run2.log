@@ -1,0 +1,6 @@
+== cascade_good
+  [cascade_good/residual] scale=1.336e+02 eta 4.917e+07 / 8.362e+07 / 1.298e+08  rel_change=8.28e+03  eta>1 in 200/200  amp_med=7.35e+05
+  [cascade_good/snap] scale=9.100e-05 eta 1.564e+04 / 1.568e+04 / 1.571e+04  rel_change=2.26e-03  eta>1 in 200/200  amp_med=7.01e+05
+  [cascade_good] eta_base=15677.8 (json 15677.8) m=17 nc=25984 |r|=1.336e+02 t=225.8s
+  (partial json written)
+== cascade_fine

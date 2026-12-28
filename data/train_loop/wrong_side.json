@@ -1,0 +1,93 @@
+{
+ "source": "results/fd_pinned.json",
+ "reference": {
+  "v_fd": -0.00820803712714771,
+  "note": "= fd['+1e-06'], the stored reference"
+ },
+ "costs": {
+  "drop_event": 0.00012397984448091464,
+  "frozen": 0.00019640174735764427,
+  "one_sided_tangent_s1e6": 0.007760858448496752
+ },
+ "definitions": {
+  "eps_fd": "|FD(+s)-FD(-s)|/|FD_c|  (two-sided asymmetry = wrong-side cost)",
+  "eps_tan": "|g_set(sg*s).d - FD_c|/|FD_c|  (= the stored spread[*].rel)",
+  "eps_cross": "|g_set(sg*s).d - FD(-sg*s)|/|FD_c|  (10.2-style wrong-side)"
+ },
+ "rows": [
+  {
+   "s": 1e-08,
+   "FD_plus": -0.008208919709349477,
+   "FD_minus": -0.008209461051494199,
+   "eps_fd": 6.595269201835696e-05,
+   "ratio_fd": 0.53196301620228,
+   "g_plus": -0.006870410709896318,
+   "eps_tan_plus": 0.16296544429937498,
+   "eps_cross_plus": 0.16313892357638496,
+   "ratio_tan_plus": 1314.4511108373083,
+   "ratio_cross_plus": 1315.8503647058408,
+   "g_minus": 0.11931894076564681,
+   "eps_tan_minus": 15.536842233693708,
+   "eps_cross_minus": 15.5369497602787,
+   "ratio_tan_minus": 125317.48445680167,
+   "ratio_cross_minus": 125318.351747654
+  },
+  {
+   "s": 1e-07,
+   "FD_plus": -0.008208828337127189,
+   "FD_minus": -0.00820915710408876,
+   "eps_fd": 4.005427320547657e-05,
+   "ratio_fd": 0.3230708456941362,
+   "g_plus": -0.006870411319378974,
+   "eps_tan_plus": 0.1629653700450014,
+   "eps_cross_plus": 0.1631018188601932,
+   "ratio_tan_plus": 1314.4505119143632,
+   "ratio_cross_plus": 1315.5510844772916,
+   "g_minus": -0.11296404534381367,
+   "eps_tan_minus": 12.76261383738022,
+   "eps_cross_minus": 12.762517442838234,
+   "ratio_tan_minus": 102941.03764055687,
+   "ratio_cross_minus": 102940.26013883963
+  },
+  {
+   "s": 1e-06,
+   "FD_plus": -0.00820803712714771,
+   "FD_minus": -0.008210102552018775,
+   "eps_fd": 0.00025163444549161775,
+   "ratio_fd": 2.0296399511160392,
+   "g_plus": -0.00827173854143151,
+   "eps_tan_plus": 0.007760858448496752,
+   "eps_cross_plus": 0.0075092240030051344,
+   "ratio_tan_plus": 62.59774305243182,
+   "ratio_cross_plus": 60.568103101315785,
+   "g_minus": -0.008199294415994889,
+   "eps_tan_minus": 0.0010651403030214565,
+   "eps_cross_minus": 0.0010651403030214565,
+   "ratio_tan_minus": 8.591237611896048,
+   "ratio_cross_minus": 8.591237611896048
+  },
+  {
+   "s": 1e-05,
+   "FD_plus": -0.008198646672913194,
+   "FD_minus": -0.008219695963544021,
+   "eps_fd": 0.0025644731261275045,
+   "ratio_fd": 20.68459705579222,
+   "g_plus": -0.008208617557707671,
+   "eps_tan_plus": 7.071490430290886e-05,
+   "eps_cross_plus": 0.001349702208303706,
+   "ratio_tan_plus": 0.5703741975075203,
+   "ratio_cross_plus": 10.886464763322705,
+   "g_minus": -0.008209626921929235,
+   "eps_tan_minus": 0.00019368757193688832,
+   "eps_cross_minus": 0.0013377435854577781,
+   "ratio_tan_minus": 1.5622504831154587,
+   "ratio_cross_minus": 10.790008578077458
+  }
+ ],
+ "answer": {
+  "stored_7e5": "eps_tan_plus at s=1e-5: the +d-side tangent is within 7.07e-5 of FD_c; it is an accuracy, not a wrong-side cost",
+  "stored_1p9e4": "eps_tan_minus at s=1e-5: the -d-side tangent, 1.94e-4",
+  "four_e5": "eps_fd at s=1e-7: 4.0e-5, derived from fd['+1e-07'] and fd['-1e-07'] (not stored as a field)",
+  "stable": "eps_fd is 2.5e-4 / 4.0e-5 / 6.6e-5 at s=1e-6/1e-7/1e-8, i.e. not stable in s; the O(1e-5) values are at the difference-quotient noise level and no two-digit value is defensible"
+ }
+}

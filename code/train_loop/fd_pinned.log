@@ -1,0 +1,21 @@
+reference |R|=9.00e-14 nit=46
+census: k1=198 k0=0 interior=31 plateau=225 floor=0
+|r-1| on k1: median 2.84e-14 max 7.19e-09
+FD s=+1e-05: -8.19864667e-03
+FD s=-1e-05: -8.21969596e-03
+FD s=+1e-06: -8.20803713e-03
+FD s=-1e-06: -8.21010255e-03
+FD s=+1e-07: -8.20882834e-03
+FD s=-1e-07: -8.20915710e-03
+FD s=+1e-08: -8.20891971e-03
+FD s=-1e-08: -8.20946105e-03
+  set s=+1e-05 n=109 g.d=-8.208618e-03 rel=7.07e-05
+  set s=-1e-05 n=119 g.d=-8.209627e-03 rel=1.94e-04
+  set s=+1e-06 n=125 g.d=-8.271739e-03 rel=7.76e-03
+  set s=-1e-06 n=117 g.d=-8.199294e-03 rel=1.07e-03
+  set s=+1e-07 n=127 g.d=-6.870411e-03 rel=1.63e-01
+  set s=-1e-07 n=130 g.d=-1.129640e-01 rel=1.28e+01
+  set s=+1e-08 n=129 g.d=-6.870411e-03 rel=1.63e-01
+  set s=-1e-08 n=130 g.d=1.193189e-01 rel=1.55e+01
+fixed point converged=False sweeps=60 n_ratio=105 rel_g=2.61e-02
+wrote /workspace/train_loop/results/fd_pinned.json

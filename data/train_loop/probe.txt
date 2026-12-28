@@ -1,0 +1,12 @@
+|R|inf = 3.905e-14  nit = 4
+r  : min -3.756  median +0.961
+phi: min 0.0000  cells on the 1-plateau 27, partially limited 35, at the 0-floor 2, on a kink 0
+  g_exact   [ 0.02104937 -0.36858545 -0.05066708 -0.00766971]  |g| 3.7273e-01
+  g_noevt   [ 0.02104937 -0.36858545 -0.05066708 -0.00766971]  |g| 3.7273e-01
+  g_frozen  [ 0.02110392 -0.36780831 -0.05075529 -0.0077518 ]  |g| 3.7197e-01
+  cos(exact,frozen) 1.000000   cos(exact,noevt) 1.000000
+  |dU_ex - dU_fr| / |dU_ex| = 5.525e-03
+  ||dR/dphi . dphi/dU|| / ||dR/dU|| = 1.308
+  rel.err(exact , fd) = 5.126e-10
+  rel.err(noevt , fd) = 5.126e-10
+  rel.err(frozen, fd) = 2.115e-03

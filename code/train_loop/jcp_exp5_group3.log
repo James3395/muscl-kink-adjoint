@@ -1,0 +1,44 @@
+ref |R|=5.87e-14 nit=15  support [35, 48, 240, 59, 251, 252, 246, 245] |r| in [0.000e+00,0.000e+00]
+  seed 20261215 homotopy [(0.0, '0.0e+00'), (0.25, '1.3e-01')]
+   [dirty] exact step 0 |R|=2.53e-01
+   [dirty] exact step 1 |R|=2.53e-01
+   [dirty] exact step 2 |R|=2.53e-01
+   [dirty] exact step 3 |R|=2.53e-01
+   [dirty] exact step 4 |R|=2.53e-01
+   [dirty] exact step 5 |R|=2.53e-01
+   [dirty] exact step 6 |R|=2.53e-01
+   [dirty] exact step 7 |R|=2.53e-01
+   [dirty] exact step 8 |R|=2.53e-01
+   [dirty] exact step 9 |R|=2.53e-01
+   [dirty] exact step 10 |R|=2.53e-01
+   [dirty] exact step 11 |R|=2.53e-01
+   [dirty] exact step 12 |R|=2.53e-01
+   [dirty] exact step 13 |R|=2.53e-01
+   [dirty] exact step 14 |R|=2.53e-01
+   [dirty] exact step 15 |R|=2.53e-01
+   [dirty] exact step 16 |R|=2.53e-01
+   [dirty] exact step 17 |R|=2.53e-01
+   [dirty] exact step 18 |R|=2.53e-01
+   [dirty] exact step 19 |R|=2.53e-01
+   [dirty] exact step 20 |R|=2.53e-01
+   [dirty] exact step 21 |R|=2.53e-01
+   [dirty] exact step 22 |R|=2.53e-01
+   [dirty] exact step 23 |R|=2.53e-01
+   [dirty] exact step 24 |R|=2.53e-01
+   [dirty] exact step 25 |R|=2.53e-01
+  seed 20261215 exact  J 9.141e-04->9.141e-04 |R|max=2.5e-01 acc=0/25 rej=25 cos_min=-0.82427900 rel=[1.00e+00,1.00e+00] FD=5.37e+04
+   [dirty] frozen step 0 |R|=2.53e-01
+  seed 20261215 frozen J 9.141e-04->8.093e-04 |R|max=2.5e-01 acc=3/25 rej=22 cos_min=-0.82427900 rel=[6.55e-03,1.00e+00] FD=2.19e+02
+  -> partial dump after seed 20261215
+  seed 20261217 homotopy [(0.0, '0.0e+00'), (0.25, '1.3e-01')]
+  seed 20261217 exact  J 8.579e-04->8.389e-04 |R|max=6.3e-14 acc=1/25 rej=24 cos_min=0.99980873 rel=[2.75e-02,2.87e-02] FD=1.83e+02
+  seed 20261217 frozen J 8.579e-04->8.389e-04 |R|max=5.4e-14 acc=1/25 rej=24 cos_min=0.99980873 rel=[2.75e-02,2.87e-02] FD=1.83e+02
+  -> partial dump after seed 20261217
+  seed 20261218 homotopy [(0.0, '0.0e+00'), (0.25, '2.3e-13'), (0.5, '3.2e-14'), (0.75, '4.0e-14'), (1.0, '3.0e-14')]
+  seed 20261218 exact  J 9.292e-03->2.674e-03 |R|max=7.1e-13 acc=14/25 rej=11 cos_min=0.99998640 rel=[4.27e-03,6.20e-03] FD=1.11e+02
+  seed 20261218 frozen J 9.292e-03->2.672e-03 |R|max=7.5e-13 acc=14/25 rej=11 cos_min=0.99998640 rel=[4.26e-03,6.20e-03] FD=1.11e+02
+  -> partial dump after seed 20261218
+  seed 20261215 exc closure=318.1% random=81.5% med|dphi| 4.57e-06 vs 1.24e-01
+  seed 20261217 exc closure=339.9% random=84.1% med|dphi| 4.18e-04 vs 1.48e-01
+  seed 20261218 exc closure=317.4% random=80.8% med|dphi| 3.50e-06 vs 1.04e-01
+pass=False  c1=[False, False, True] c2=[False, False, False] c3=[False, False, False] 264.5s

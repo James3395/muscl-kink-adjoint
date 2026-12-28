@@ -1,0 +1,41 @@
+{
+ "written_before_running": true,
+ "case": "steady viscous Burgers with linear drag, d/dx(U^2/2) = -k U + nu U_xx, k=1, nu=0.0025, U(0)=1, U(1)=-1, N=256, Rusanov + MUSCL/Barth-Jespersen; a stationary shock at x=1/2 (jump 0.5 -> -0.5) held by the drag and the outlet state",
+ "pinning": "the far field of the exact solution is the straight line U=1-x (x<1/2) / U=-x (x>1/2), so r=1 exactly there; the reference state has 198/256 cells with |r-1|<=1e-8 (median 2.8e-14), 31 interior cells and 27 plateau cells",
+ "theta": "4 closure coefficients: 2 face-flux basis functions (Gaussians at x=0.30, 0.70), 2 drag basis functions (x=0.50, 0.85)",
+ "theta_ref": [
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "uobs": "U(theta_ref) + 0.05*exp(-((x-xc)/0.40)^2) with xc=0.45/0.50/0.55 for seeds 20261215/16/17 -- the pinned state is unique, so the three seeds are three data targets, not three theta perturbations (perturbing theta destroys the pinning)",
+ "objective": "0.5 dx sum_i (u_i-u_i^obs)^2 + 0.5 gamma |theta|^2",
+ "gamma": 0.0001,
+ "steps": 15,
+ "lr": 0.02,
+ "seeds": [
+  20261215,
+  20261216,
+  20261217
+ ],
+ "theta0": "theta_ref (the pinned state), then Adam",
+ "branch_rule": "at r=1 a kink cell takes the ratio branch iff dr<0; at r=0 iff dr>0; fixed point, max 60 sweeps; stability and the gradient spread of the last two sweeps are reported",
+ "modes": [
+  "exact",
+  "noevt",
+  "frozen",
+  "fd"
+ ],
+ "wrong_branch": "two measures: (a) the opposite one-sided finite difference along the exact descent direction, (b) the counterfactual with every kink branch flipped",
+ "metrics": [
+  "cos(g_exact,g_frozen), cos(g_exact,g_noevt)",
+  "relative error per step",
+  "dJ = J_fr - J_ex",
+  "dJ / (J0 - J_final)",
+  "kink census per step",
+  "branch-set stability and size"
+ ],
+ "reporting": "all three seeds, all steps, no exclusion",
+ "budget_cpu_s": 7200
+}

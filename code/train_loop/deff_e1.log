@@ -1,0 +1,5 @@
+snap: m=50 pert=5.25e-07 max_dist=2.88e-14
+keep=48 of m=50
+eta=1.788446381974476  archived=1.788448124196133  d_med=0.422793512472016  archived=0.216743209463307
+sv(Gm) vs sv(Gg) rel diff 3.75e-15; solve_res 3.16e-15
+wrote results/deff_e1.{npz,json}

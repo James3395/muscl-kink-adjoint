@@ -1,0 +1,38 @@
+== cascade_good
+  [cascade_good/residual] scale=1.336e+02 eta 4.917e+07 / 8.362e+07 / 1.298e+08  rel_change=8.28e+03  eta>1 in 200/200  amp_med=7.35e+05
+  [cascade_good/snap] scale=9.100e-05 eta 1.564e+04 / 1.568e+04 / 1.571e+04  rel_change=2.26e-03  eta>1 in 200/200  amp_med=7.01e+05
+  [cascade_good] eta_base=15677.8 (json 15677.8) m=17 nc=25984 |r|=1.336e+02 t=228.8s
+== cascade_fine
+  [cascade_fine/residual] scale=2.148e+02 eta 1.329e+08 / 1.822e+08 / 2.417e+08  rel_change=5.14e+02  eta>1 in 200/200  amp_med=1.08e+06
+  [cascade_fine/snap] scale=9.100e-05 eta 4.696e+05 / 4.696e+05 / 4.696e+05  rel_change=8.14e-05  eta>1 in 200/200  amp_med=1.06e+06
+  [cascade_fine] eta_base=469593 (json 469593) m=23 nc=36004 |r|=2.148e+02 t=451.5s
+== cascade_skew
+  [cascade_skew/residual] scale=2.319e+02 eta 1.722e+08 / 3.83e+08 / 6.123e+08  rel_change=6.49e+03  eta>1 in 200/200  amp_med=1.65e+06
+  [cascade_skew/snap] scale=9.100e-05 eta 9.422e+04 / 9.431e+04 / 9.443e+04  rel_change=1.19e-03  eta>1 in 200/200  amp_med=1.67e+06
+  [cascade_skew] eta_base=94316.6 (json 94316.6) m=13 nc=25984 |r|=2.319e+02 t=167.4s
+== annulus_orth
+Traceback (most recent call last):
+  File "/workspace/train_loop/eta_sensitivity.py", line 205, in <module>
+    main()
+    ~~~~^^
+  File "/workspace/train_loop/eta_sensitivity.py", line 194, in main
+    res.append(analyse(name, M, J, U, lam, an, A, A is not None,
+               ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                       1 if args.check else args.draws))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/train_loop/eta_sensitivity.py", line 96, in analyse
+    Us, _ = F.snap(U, J, M, evs, lim)
+            ~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/workspace/d1p_2d/fvm2d_unstr.py", line 810, in snap
+    return U, fields(U, J, M)
+              ~~~~~~^^^^^^^^^
+  File "/workspace/d1p_2d/fvm2d_unstr.py", line 511, in fields
+    g, Uext = grad_np(U, J, M)
+              ~~~~~~~^^^^^^^^^
+  File "/workspace/d1p_2d/fvm2d_unstr.py", line 504, in grad_np
+    Uext = np.concatenate([U, np.asarray(ghosts(jnp.asarray(U), J))], axis=0)
+                                         ~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/workspace/d1p_2d/fvm3_cascade.py", line 729, in ghosts
+    p2 = J["p2"]
+         ~^^^^^^
+KeyError: 'p2'

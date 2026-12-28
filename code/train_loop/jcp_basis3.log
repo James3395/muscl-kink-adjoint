@@ -1,0 +1,47 @@
+theta*: |R|=1.123e-12 nit=1
+rank(new basis): sigma=[4107.902 3678.62  3588.482 3176.418] cond=1.293e+00
+rank(old basis, exact identity): sigma_min=5.682e-13 cond=7.273e+15
+lr=6.919e-03
+  0.12 exact  3 J=6.0127e-03 |R|=1.1e-12 cos=0.964004 rel=0.432 a=1
+  0.12 exact  6 J=3.3242e-03 |R|=1.0e-12 cos=0.959840 rel=0.508 a=0.25
+  0.12 exact  9 J=3.2898e-03 |R|=1.1e-12 cos=0.971162 rel=0.450 a=0.5
+  0.12 exact 12 J=3.2420e-03 |R|=1.1e-12 cos=0.978048 rel=0.381 a=0.5
+  0.12 exact 15 J=3.1869e-03 |R|=1.1e-12 cos=0.987625 rel=0.342 a=1
+  0.12 exact 18 J=3.1359e-03 |R|=1.2e-12 cos=0.985653 rel=0.343 a=0.5
+  0.12 frozen  3 J=7.3874e-03 |R|=1.1e-12 cos=0.968356 rel=0.520 a=1
+  0.12 frozen  6 J=4.2113e-03 |R|=1.1e-12 cos=0.966991 rel=0.398 a=1
+  0.12 frozen  9 J=4.1787e-03 |R|=1.4e-12 cos=0.986433 rel=0.343 a=1
+  0.12 frozen 12 J=3.6496e-03 |R|=1.1e-12 cos=0.978707 rel=0.410 a=1
+  0.12 frozen 15 J=3.5620e-03 |R|=1.2e-12 cos=0.974321 rel=0.510 a=1
+  0.12 frozen 18 J=3.4868e-03 |R|=1.4e-12 cos=0.947894 rel=0.443 a=1
+  seed 20261227: |dJ|/drop=2.004e-02 nrej=0 census={'n_gt1_1e3': 131, 'n_gt1_1e8': 0, 'n_f0_1e3': 194, 'n_f0_1e8': 192, 'n_tot': 32320}
+  0.18 exact  3 J=1.6217e-02 |R|=1.3e-12 cos=0.985727 rel=0.421 a=1
+  0.18 exact  6 J=6.5317e-03 |R|=1.1e-12 cos=0.989837 rel=0.387 a=1
+  0.18 exact  9 J=3.3770e-03 |R|=1.1e-12 cos=0.994091 rel=0.372 a=1
+  0.18 exact 12 J=2.6649e-03 |R|=1.1e-12 cos=0.931320 rel=0.408 a=1
+  0.18 exact 15 J=2.6649e-03 |R|=1.1e-12 cos=0.790413 rel=0.632 a=0
+  0.18 exact 18 J=2.6633e-03 |R|=1.1e-12 cos=0.743878 rel=0.688 a=0.0625
+  0.18 frozen  3 J=1.6294e-02 |R|=1.1e-12 cos=0.984233 rel=0.430 a=1
+  0.18 frozen  6 J=7.4138e-03 |R|=1.3e-12 cos=0.978916 rel=0.451 a=1
+  0.18 frozen  9 J=3.2516e-03 |R|=1.2e-12 cos=0.980581 rel=0.461 a=1
+  0.18 frozen 12 J=2.7856e-03 |R|=1.1e-12 cos=0.905763 rel=0.511 a=0
+  0.18 frozen 15 J=2.7772e-03 |R|=1.1e-12 cos=0.890226 rel=0.568 a=0.25
+  0.18 frozen 18 J=2.7753e-03 |R|=1.6e-12 cos=0.884225 rel=0.656 a=0.0625
+  seed 20261233: |dJ|/drop=3.510e-03 nrej=4 census={'n_gt1_1e3': 123, 'n_gt1_1e8': 0, 'n_f0_1e3': 194, 'n_f0_1e8': 192, 'n_tot': 32320}
+  0.24 exact  3 J=3.2777e-02 |R|=1.2e-12 cos=0.999184 rel=0.369 a=1
+  0.24 exact  6 J=1.6079e-02 |R|=1.1e-12 cos=0.994658 rel=0.340 a=1
+  0.24 exact  9 J=6.9620e-03 |R|=1.2e-12 cos=0.996208 rel=0.303 a=1
+  0.24 exact 12 J=4.8623e-03 |R|=1.1e-12 cos=0.984956 rel=0.368 a=1
+  0.24 exact 15 J=4.8543e-03 |R|=1.0e-12 cos=0.980975 rel=0.392 a=0.5
+  0.24 exact 18 J=4.7958e-03 |R|=1.1e-12 cos=0.969384 rel=0.430 a=0.5
+  0.24 frozen  3 J=3.2905e-02 |R|=1.1e-12 cos=0.999162 rel=0.369 a=1
+  0.24 frozen  6 J=1.5948e-02 |R|=1.4e-12 cos=0.992995 rel=0.348 a=1
+  0.24 frozen  9 J=6.4814e-03 |R|=1.1e-12 cos=0.986476 rel=0.344 a=1
+  0.24 frozen 12 J=4.7180e-03 |R|=1.0e-12 cos=0.951437 rel=0.454 a=0.25
+  0.24 frozen 15 J=4.7089e-03 |R|=1.0e-12 cos=0.956811 rel=0.445 a=0.25
+  0.24 frozen 18 J=4.6897e-03 |R|=1.1e-12 cos=0.952731 rel=0.468 a=0.5
+  seed 20261239: |dJ|/drop=1.670e-03 nrej=1 census={'n_gt1_1e3': 140, 'n_gt1_1e8': 0, 'n_f0_1e3': 194, 'n_f0_1e8': 192, 'n_tot': 32320}
+  seed 20261227 excite param 71.39-148.4% med 112.7% | rand med 199.4%
+  seed 20261233 excite param 75.29-159.5% med 117.5% | rand med 180.2%
+  seed 20261239 excite param 72.53-163.8% med 113.5% | rand med 202.5%
+wrote results/jcp_basis3.json (607s)

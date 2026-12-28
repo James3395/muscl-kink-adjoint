@@ -1,0 +1,60 @@
+{
+ "64_minmod": {
+  "n_small": 0,
+  "hist": {},
+  "n_lines": 0,
+  "top_line": null,
+  "top_share": 0.0,
+  "sym_plane_rel": 0.014040551575528694,
+  "sym_plane_v_rel": 0.01665337694151773,
+  "mid_faces": [
+   31,
+   32
+  ]
+ },
+ "64_vanleer": {
+  "n_small": 186,
+  "hist": {
+   "y:r0": 132,
+   "y:rinf": 54
+  },
+  "n_lines": 2,
+  "top_line": 32,
+  "top_share": 0.7096774193548387,
+  "sym_plane_rel": 0.05455194652102762,
+  "sym_plane_v_rel": 3.5661265621952794e-16,
+  "mid_faces": [
+   31,
+   32
+  ]
+ },
+ "128_minmod": {
+  "n_small": 0,
+  "hist": {},
+  "n_lines": 0,
+  "top_line": null,
+  "top_share": 0.0,
+  "sym_plane_rel": 0.015051137375879077,
+  "sym_plane_v_rel": 0.013683679451539126,
+  "mid_faces": [
+   63,
+   64
+  ]
+ },
+ "128_vanleer": {
+  "n_small": 341,
+  "hist": {
+   "y:r0": 274,
+   "y:rinf": 67
+  },
+  "n_lines": 2,
+  "top_line": 64,
+  "top_share": 0.8035190615835777,
+  "sym_plane_rel": 0.051935977433273904,
+  "sym_plane_v_rel": 6.266159664078155e-09,
+  "mid_faces": [
+   63,
+   64
+  ]
+ }
+}

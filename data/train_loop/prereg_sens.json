@@ -1,0 +1,47 @@
+{
+ "written_before_running": true,
+ "part1": {
+  "case": "1D steady FVM, N=64, Pe=3, theta_ref=(0.5,0.4,0.8,0.4)",
+  "sets": {
+   "E8": "8 cells with the smallest |r_i-1| at theta_ref",
+   "E0": "cells with r_i <= 0 at theta_ref (phi=0 floor)",
+   "j1": "single cell with the smallest |r_i-1| at theta_ref"
+  },
+  "objective": "0.5*mean_{i in E}(u_i-u_i^obs)^2 + 0.5*gamma*|theta|^2",
+  "gamma": 0.0001,
+  "steps": 15,
+  "lr": 0.02,
+  "seeds": [
+   20261215,
+   20261216,
+   20261217
+  ],
+  "theta0": "theta_ref + 0.4*N(0,1), rng seeded by the seed",
+  "metrics": [
+   "cos(g_exact,g_frozen) per step",
+   "relative error per step",
+   "dJ = J_fr - J_ex",
+   "dJ / (J0 - J_final)",
+   "||dtheta||",
+   "active-set switches"
+  ],
+  "reporting": "all three sets, all three seeds, no exclusion"
+ },
+ "part2": {
+  "reachability_check": "count cells with |r-1| <= 1e-3 over the 192 logged states of part 1 and the main run",
+  "case": "linear-profile fixed point, S_i = (a/2)(1-0.5*[i in {0,N-1}])",
+  "verification": [
+   "max |r-1| over interior cells <= 1e-12",
+   "|R|inf <= 1e-13"
+  ],
+  "comparison": "exact (one-sided, branch fixed point) vs noevt vs frozen, against a one-sided FD along the descent direction d = -g/|g|, step 1e-6, both sides reported",
+  "branch_rule": "cell uses the ratio branch iff dr = (dr/dU)(dU/dtheta).d < 0, fixed point, max 6 sweeps; report whether the branch set stabilises"
+ },
+ "part3": {
+  "case": "2D, 24x12, van Leer, Pe=3, gamma=1e-4, lr=0.02",
+  "change": "backtracking line search on theta (lambda = 1, 1/2, ... 2^-12), accept the first lambda whose steady solve converges to |R|inf <= 1e-10 and does not increase J; applied identically to exact and frozen",
+  "reporting": "all three seeds; per-seed final |R|, FD certification at the final theta, cos, dJ; failures reported as such",
+  "known_failure": "without a line search 2/3 seeds end at |R| ~ 0.5"
+ },
+ "budget_cpu_s": 5400
+}

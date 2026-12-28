@@ -1,0 +1,93 @@
+ref |R|=5.87e-14 nit=15  support [35, 48, 240, 59, 251, 252, 246, 245] |r| in [0.000e+00,0.000e+00]
+  seed 20261215 exact  J 3.626e-02->2.938e-02 |R|max=7.8e-13 acc=15/25 rej=10 cos_min=0.99988893 rel=[4.01e-03,1.49e-02] FD=4.35e+01
+  seed 20261215 frozen J 3.626e-02->3.420e-02 |R|max=7.8e-13 acc=4/25 rej=21 cos_min=0.99988893 rel=[4.01e-03,1.49e-02] FD=2.27e+01
+  -> partial dump after seed 20261215
+   [dirty] exact step 0 |R|=3.23e-01
+   [dirty] exact step 1 |R|=3.23e-01
+   [dirty] exact step 2 |R|=3.23e-01
+   [dirty] exact step 3 |R|=3.23e-01
+   [dirty] exact step 4 |R|=3.23e-01
+   [dirty] exact step 5 |R|=3.23e-01
+   [dirty] exact step 6 |R|=3.23e-01
+   [dirty] exact step 7 |R|=3.23e-01
+   [dirty] exact step 8 |R|=3.23e-01
+   [dirty] exact step 9 |R|=3.23e-01
+   [dirty] exact step 10 |R|=3.23e-01
+   [dirty] exact step 11 |R|=3.23e-01
+   [dirty] exact step 12 |R|=3.23e-01
+   [dirty] exact step 13 |R|=3.23e-01
+   [dirty] exact step 14 |R|=3.23e-01
+   [dirty] exact step 15 |R|=3.23e-01
+   [dirty] exact step 16 |R|=3.23e-01
+   [dirty] exact step 17 |R|=3.23e-01
+   [dirty] exact step 18 |R|=3.23e-01
+   [dirty] exact step 19 |R|=3.23e-01
+   [dirty] exact step 20 |R|=3.23e-01
+   [dirty] exact step 21 |R|=3.23e-01
+   [dirty] exact step 22 |R|=3.23e-01
+   [dirty] exact step 23 |R|=3.23e-01
+   [dirty] exact step 24 |R|=3.23e-01
+   [dirty] exact step 25 |R|=3.23e-01
+  seed 20261217 exact  J 3.213e-03->3.213e-03 |R|max=3.2e-01 acc=0/25 rej=25 cos_min=-0.68904121 rel=[1.01e+00,1.01e+00] FD=9.68e-01
+   [dirty] frozen step 0 |R|=3.23e-01
+   [dirty] frozen step 1 |R|=3.23e-01
+   [dirty] frozen step 2 |R|=3.23e-01
+   [dirty] frozen step 3 |R|=3.23e-01
+   [dirty] frozen step 4 |R|=3.23e-01
+   [dirty] frozen step 5 |R|=3.23e-01
+   [dirty] frozen step 6 |R|=3.23e-01
+   [dirty] frozen step 7 |R|=3.23e-01
+   [dirty] frozen step 8 |R|=3.23e-01
+   [dirty] frozen step 9 |R|=3.23e-01
+   [dirty] frozen step 10 |R|=3.23e-01
+   [dirty] frozen step 11 |R|=3.23e-01
+   [dirty] frozen step 12 |R|=3.23e-01
+   [dirty] frozen step 13 |R|=3.23e-01
+   [dirty] frozen step 14 |R|=3.23e-01
+   [dirty] frozen step 15 |R|=3.23e-01
+   [dirty] frozen step 16 |R|=3.23e-01
+   [dirty] frozen step 17 |R|=3.23e-01
+   [dirty] frozen step 18 |R|=3.23e-01
+   [dirty] frozen step 19 |R|=3.23e-01
+   [dirty] frozen step 20 |R|=3.23e-01
+   [dirty] frozen step 21 |R|=3.23e-01
+   [dirty] frozen step 22 |R|=3.23e-01
+   [dirty] frozen step 23 |R|=3.23e-01
+   [dirty] frozen step 24 |R|=3.23e-01
+   [dirty] frozen step 25 |R|=3.23e-01
+  seed 20261217 frozen J 3.213e-03->3.213e-03 |R|max=3.2e-01 acc=0/25 rej=25 cos_min=-0.68904121 rel=[1.01e+00,1.01e+00] FD=9.68e-01
+  -> partial dump after seed 20261217
+   [dirty] exact step 0 |R|=1.81e-01
+  seed 20261218 exact  J 4.663e-01->4.662e-01 |R|max=1.8e-01 acc=1/25 rej=24 cos_min=-0.75060602 rel=[8.94e-03,1.00e+00] FD=2.58e+00
+   [dirty] frozen step 0 |R|=1.81e-01
+   [dirty] frozen step 1 |R|=1.81e-01
+   [dirty] frozen step 2 |R|=1.81e-01
+   [dirty] frozen step 3 |R|=1.81e-01
+   [dirty] frozen step 4 |R|=1.81e-01
+   [dirty] frozen step 5 |R|=1.81e-01
+   [dirty] frozen step 6 |R|=1.81e-01
+   [dirty] frozen step 7 |R|=1.81e-01
+   [dirty] frozen step 8 |R|=1.81e-01
+   [dirty] frozen step 9 |R|=1.81e-01
+   [dirty] frozen step 10 |R|=1.81e-01
+   [dirty] frozen step 11 |R|=1.81e-01
+   [dirty] frozen step 12 |R|=1.81e-01
+   [dirty] frozen step 13 |R|=1.81e-01
+   [dirty] frozen step 14 |R|=1.81e-01
+   [dirty] frozen step 15 |R|=1.81e-01
+   [dirty] frozen step 16 |R|=1.81e-01
+   [dirty] frozen step 17 |R|=1.81e-01
+   [dirty] frozen step 18 |R|=1.81e-01
+   [dirty] frozen step 19 |R|=1.81e-01
+   [dirty] frozen step 20 |R|=1.81e-01
+   [dirty] frozen step 21 |R|=1.81e-01
+   [dirty] frozen step 22 |R|=1.81e-01
+   [dirty] frozen step 23 |R|=1.81e-01
+   [dirty] frozen step 24 |R|=1.81e-01
+   [dirty] frozen step 25 |R|=1.81e-01
+  seed 20261218 frozen J 4.663e-01->4.663e-01 |R|max=1.8e-01 acc=0/25 rej=25 cos_min=-0.75060602 rel=[1.00e+00,1.00e+00] FD=1.02e+06
+  -> partial dump after seed 20261218
+  seed 20261215 exc closure=376.1% random=71.4% med|dphi| 2.06e-04 vs 1.91e+01
+  seed 20261217 exc closure=369.6% random=82.6% med|dphi| 6.25e-04 vs 9.66e+01
+  seed 20261218 exc closure=359.8% random=72.5% med|dphi| 2.26e-04 vs 1.05e-01
+pass=False  c1=[True, False, False] c2=[False, False, False] c3=[False, False, False] 1007.9s

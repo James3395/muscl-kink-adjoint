@@ -1,0 +1,194 @@
+{
+ "draws": 200,
+ "seed": 20261215,
+ "snap_scale": 9.1e-05,
+ "note": "cascade cases parsed from results/eta_run.log (first complete pass); annulus from results/eta_sensitivity.json (full detail). d_e detail for fine/skew only in the log.",
+ "cases": [
+  {
+   "name": "cascade_good",
+   "eta_base": 15677.8,
+   "eta_json": 15677.8,
+   "m": 17,
+   "nc": 25984,
+   "res": 133.6,
+   "groups": {
+    "residual": {
+     "case": "cascade_good",
+     "group": "residual",
+     "scale": 133.6,
+     "eta": {
+      "min": 49170000.0,
+      "med": 83620000.0,
+      "max": 129800000.0
+     },
+     "rel_change": 8280.0,
+     "frac_eta_gt1": 1.0,
+     "amp_med": 735000.0
+    },
+    "snap": {
+     "case": "cascade_good",
+     "group": "snap",
+     "scale": 9.1e-05,
+     "eta": {
+      "min": 15640.0,
+      "med": 15680.0,
+      "max": 15710.0
+     },
+     "rel_change": 0.00226,
+     "frac_eta_gt1": 1.0,
+     "amp_med": 701000.0
+    }
+   }
+  },
+  {
+   "name": "cascade_fine",
+   "eta_base": 469593.0,
+   "eta_json": 469593.0,
+   "m": 23,
+   "nc": 36004,
+   "res": 214.8,
+   "groups": {
+    "residual": {
+     "case": "cascade_fine",
+     "group": "residual",
+     "scale": 214.8,
+     "eta": {
+      "min": 132900000.0,
+      "med": 182200000.0,
+      "max": 241700000.0
+     },
+     "rel_change": 514.0,
+     "frac_eta_gt1": 1.0,
+     "amp_med": 1080000.0
+    },
+    "snap": {
+     "case": "cascade_fine",
+     "group": "snap",
+     "scale": 9.1e-05,
+     "eta": {
+      "min": 469600.0,
+      "med": 469600.0,
+      "max": 469600.0
+     },
+     "rel_change": 8.14e-05,
+     "frac_eta_gt1": 1.0,
+     "amp_med": 1060000.0
+    }
+   }
+  },
+  {
+   "name": "cascade_skew",
+   "eta_base": 94316.6,
+   "eta_json": 94316.6,
+   "m": 13,
+   "nc": 25984,
+   "res": 231.9,
+   "groups": {
+    "residual": {
+     "case": "cascade_skew",
+     "group": "residual",
+     "scale": 231.9,
+     "eta": {
+      "min": 172200000.0,
+      "med": 383000000.0,
+      "max": 612300000.0
+     },
+     "rel_change": 6490.0,
+     "frac_eta_gt1": 1.0,
+     "amp_med": 1650000.0
+    },
+    "snap": {
+     "case": "cascade_skew",
+     "group": "snap",
+     "scale": 9.1e-05,
+     "eta": {
+      "min": 94220.0,
+      "med": 94310.0,
+      "max": 94430.0
+     },
+     "rel_change": 0.00119,
+     "frac_eta_gt1": 1.0,
+     "amp_med": 1670000.0
+    }
+   }
+  },
+  {
+   "name": "annulus_orth",
+   "nc": 3456,
+   "m": 25,
+   "lim": "bj",
+   "lam": 2.8768094418447943,
+   "A_source": "assembled",
+   "t_jac": 28.821687179000946,
+   "t_total": 69.42607450300056,
+   "eta_base": 1.9613480239698193,
+   "eta_json": 1.961348023969822,
+   "d_base": {
+    "med": 0.15089658965165492,
+    "min": 0.006937739986843973,
+    "max": 1.5638077677034816,
+    "n_gt1": 1
+   },
+   "residual_norm": 55.69428666872644,
+   "residual_rel": NaN,
+   "snap_pert": 8.103988949012738e-05,
+   "cond": 107523939.81918205,
+   "groups": {
+    "residual": {
+     "scale": 55.69428666872644,
+     "eta": {
+      "min": 170.14427696483563,
+      "med": 286.6092337820463,
+      "max": 392.93875553428956,
+      "spread": 0.7773457806278471,
+      "std_rel": 0.13662259474010993
+     },
+     "rel_change": 199.34116879419048,
+     "d_med": {
+      "min": 0.5985640059912135,
+      "med": 1.4950255640514492,
+      "max": 4.0797744773041025
+     },
+     "d_abs": {
+      "min": 0.00044090747240545236,
+      "med": 1.4950255640514492,
+      "max": 145.69817879636335
+     },
+     "frac_eta_gt1": 1.0,
+     "amp": {
+      "min": 3.5359259365992415,
+      "med": 5.493856039717983,
+      "max": 7.3686118876044535
+     }
+    },
+    "snap": {
+     "scale": 9.1e-05,
+     "eta": {
+      "min": 1.961205695211259,
+      "med": 1.9613499530056944,
+      "max": 1.9615412062933464,
+      "spread": 0.00017106130477793316,
+      "std_rel": 3.0337399457661713e-05
+     },
+     "rel_change": 9.849466854742404e-05,
+     "d_med": {
+      "min": 0.15088742977784128,
+      "med": 0.15089695299334738,
+      "max": 0.15090827901246381
+     },
+     "d_abs": {
+      "min": 0.006924046391369511,
+      "med": 0.15089695299334738,
+      "max": 1.5638741572211
+     },
+     "frac_eta_gt1": 1.0,
+     "amp": {
+      "min": 4.047928988212212,
+      "med": 5.438218811555755,
+      "max": 7.555546944553
+     }
+    }
+   }
+  }
+ ]
+}

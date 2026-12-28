@@ -1,0 +1,5 @@
+[structured_e1_64_minmod] m=94 eta=1.78845 d_eff(E)=22.878 d_eff(N)=47.992 rank1%=91 nu=1.3067975506822886
+[structured_e1_64_minmod_general] m=94 eta=1.78845 d_eff(E)=22.878 d_eff(N)=47.992 rank1%=91 nu=1.3067975506823055
+[annulus_orth_bj] m=25 eta=1.96135 (json 1.96135) d_eff(E)=4.855 rank1%=22
+[cascade_good] m=17 eta=15677.8 (json 15677.8) d_eff(E)=1.004 rank1%=2
+wrote /workspace/train_loop/results/deff.json

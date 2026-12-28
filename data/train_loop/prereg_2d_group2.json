@@ -1,0 +1,34 @@
+{
+  "protocol": "group 2: independent 2D configuration, 24x12 frame",
+  "written_before_run": true,
+  "purpose": "decide whether '2D frozen error ~20%' is robust or an artefact of the group-1 setup",
+  "grid": {"nx": 24, "ny": 12, "pe": 3.0, "limiter": "vl", "y": "periodic"},
+  "closure": {
+    "n_theta": 6,
+    "description": "4 interface-flux corrections + 2 source/sink terms (group 1 had 2+2=4)",
+    "flux_basis": "exp(-((x-xc)^2/0.15^2 + (y-0.25)^2/0.18^2)), xc = 0.25, 0.45, 0.65, 0.85",
+    "source_basis": "exp(-((x-xc)^2/0.14^2 + (y-0.25)^2/0.10^2)), xc = 0.35, 0.75",
+    "theta_ref": [0.5, 0.4, 0.8, 0.4, 0.3, 0.2],
+    "theta0": "theta_ref + 0.3 * N(0, I_6), numpy default_rng(seed)"
+  },
+  "objective": {
+    "type": "localised",
+    "support": "the 8 cells with the smallest |r_min| at the reference state (nearest the lower kink r=0), fixed at theta_ref",
+    "weights": "w_i = 1/(dx * 8) on the support, 0 elsewhere",
+    "u_obs": "reference state at theta_ref + 0.05 * exp(-((x-0.45)^2/0.40^2)) (same perturbation as group 1)",
+    "gamma": 1e-4,
+    "J": "0.5 * sum_i w_i (u_i - u_obs_i)^2 + 0.5 * gamma * |theta|^2"
+  },
+  "optimiser": {"name": "Adam + backtracking", "lr": 0.005, "steps": 25,
+                "backtracking": "a in {1,1/2,...,1/32}: accept the largest a with new state |R|_inf <= 1e-12 and J not increasing; otherwise the step is rejected (a=0)"},
+  "seeds": [20261215, 20261217, 20261218],
+  "criteria": {
+    "c1_every_step_residual": "|R|_inf <= 1e-12 at all 26 theta",
+    "c2_accepted_steps": "accepted >= 20 of the 25 steps (a step counts as accepted iff its state converged and J did not increase; hard-rejected steps do not count)",
+    "c3_fd_certification": "at each seed's exact endpoint, |g_exact - g_FD| / |g_FD| <= 1e-8 with central difference s = 1e-5"
+  },
+  "discard_rule": "if ANY seed fails ANY of c1/c2/c3, the whole group is discarded: no seed substitution, no step-size change, no objective change. The report states which criterion failed and quotes the raw output.",
+  "reported_if_passing": ["min cos", "relative error range", "|J_frozen-J_exact|/dJ_achieved",
+                          "excitation rate of the closure direction vs 20 random RHS",
+                          "counts of cells with |r-1|<1e-3, <1e-8 and |r|<1e-3, <1e-8"]
+}

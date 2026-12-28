@@ -1,0 +1,6 @@
+== annulus_orth
+  [annulus_orth/residual] scale=5.569e+01 eta 170.1 / 286.6 / 392.9  rel_change=1.99e+02  eta>1 in 200/200  amp_med=5.49e+00
+  [annulus_orth/snap] scale=9.100e-05 eta 1.961 / 1.961 / 1.962  rel_change=9.85e-05  eta>1 in 200/200  amp_med=5.44e+00
+  [annulus_orth] eta_base=1.96135 (json 1.96135) m=25 nc=3456 |r|=5.569e+01 t=69.4s
+  (partial json written)
+wrote /workspace/train_loop/results/eta_sensitivity.json

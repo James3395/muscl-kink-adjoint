@@ -1,0 +1,16 @@
+  cloud: 12373 interior points, h in [0.0029,0.0135]
+  sliver flips: 0
+  base ang_min 5.29 vol_ratio 9.3e+02 -> floor 3.00 (requested 10.0)
+  jitter/shear used 0.050/0.000  ang_min 5.28  vol_ratio 1.0e+03
+[good] {'ncell': 25984, 'nface': 39596, 'nb': 1240, 'nwall': 798, 'ninlet': 43, 'noutlet': 43, 'nper': 356, 'ninterior': 23302, 'ang_min': 7.715071436073351, 'ang_max': 163.61952144642035, 'ang_med': 58.30566081938973, 'n_ang_lt20': 209, 'n_ang_gt140': 64, 'n_ang_cell_lt10': 6, 'ang_min_far': 7.715071436073351, 'ang_p1': 22.101267646103107, 'nonorth_med': 7.268084677919841, 'nonorth_p90': 19.460478282351104, 'nonorth_max': 66.5257009133268, 'skew_med': 0.10044065109550773, 'skew_max': 1.355093428923221, 'vol_ratio': 978.4810306939808, 'area': 1.465098584883718, 'mesh': 'good', 'jitter': 0.05, 'shear': 0.0, 'ang_req': 10.0, 'vol_req': 10000.0, 'quality_pass': False}
+    LTS[sm eps=0.01] 6000 steps  |R|/|R0|=8.210e-03
+    LTS[sm eps=0.001] 1500 steps  |R|/|R0|=6.854e-03
+    LTS[sm eps=0.0001] 1500 steps  |R|/|R0|=8.728e-03
+    LTS[bj eps=0.0] 8000 steps  |R|/|R0|=5.319e-03
+    frozen-newton 0: |R|/|R0|=5.319e-03
+  A loaded: (103936, 103936) nnz=3457819
+  census [(0.01, 5113), (0.001, 1616), (0.0001, 1284), (1e-05, 1256), (1e-06, 1253), (0.0, 1253)]
+  identity: pool 354, selected 32, active 17, snap 1.90e-06
+    d/eta: A 0s  LU 4s  eta 15677.822
+  identity rel 0.027583247007455167 m 17 eta 15677.821665824935 cond None
+  analysis done in 16.7s

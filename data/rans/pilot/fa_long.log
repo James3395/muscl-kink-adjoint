@@ -1,0 +1,22 @@
+ncell 5196  R0 2.7627e+05  r_start 1.8662e-03
+[rd 0] detect: 4941 cells / 28990 (cell,comp) chatter (> 0.001), per comp [4867, 4862, 4874, 4900, 4769, 4718], r 1.4265e-03, wall 13.6%
+[rd 0] frozen LTS 4000: |R_frozen|/|R0| 1.6723e-05  exact 7.2860e-03  wall 1.1%  79s
+[rd 0] newton  0 |R|/|R0|=1.6723e-05 pt=1
+[rd 0] newton  5 |R|/|R0|=1.1449e-05 pt=0.027
+[rd 0] newton done: frozen 1.1443e-05  exact 7.2865e-03  wall 1.1%  Fx 0.2620 Fy 0.1886 Mmax 1.072
+[rd 1] detect: 4940 cells / 28986 (cell,comp) chatter (> 0.001), per comp [4863, 4864, 4879, 4902, 4748, 4730], r 2.1345e-03, wall 4.0%
+[rd 1] frozen LTS 4000: |R_frozen|/|R0| 3.2592e-06  exact 3.8966e-03  wall 1.0%  87s
+[rd 1] newton  0 |R|/|R0|=3.2592e-06 pt=1
+[rd 1] newton  5 |R|/|R0|=2.8278e-06 pt=0.0081
+[rd 1] newton done: frozen 4.1982e-06  exact 3.8966e-03  wall 1.0%  Fx 0.2623 Fy 0.1889 Mmax 1.064
+[rd 2] detect: 4940 cells / 28977 (cell,comp) chatter (> 0.001), per comp [4859, 4866, 4871, 4896, 4755, 4730], r 2.0670e-03, wall 10.9%
+[rd 2] frozen LTS 4000: |R_frozen|/|R0| 3.5336e-06  exact 6.3877e-03  wall 2.8%  111s
+[rd 2] newton  0 |R|/|R0|=3.5336e-06 pt=1
+[rd 2] newton  5 |R|/|R0|=2.9310e-06 pt=0.0081
+[rd 2] newton done: frozen 2.9310e-06  exact 6.3877e-03  wall 2.8%  Fx 0.2619 Fy 0.1895 Mmax 1.065
+{
+ "r_final_frozen": 2.9309833625194234e-06,
+ "r_final_exact": 0.006387668561423636,
+ "wall_s": 416.0318816600011,
+ "peak_mb": 1024.234375
+}

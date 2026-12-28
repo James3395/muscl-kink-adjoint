@@ -1,0 +1,7 @@
+{
+ "gemm_gflops": 119.2,
+ "triad_gflops": 1.0,
+ "copy_gbs": 24.02,
+ "nproc": 5,
+ "balance_flop_per_byte": 4.96
+}

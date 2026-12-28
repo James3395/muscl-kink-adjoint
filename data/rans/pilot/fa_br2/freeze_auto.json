@@ -1,0 +1,33 @@
+{
+ "R0": 276272.48044258234,
+ "ncell": 5196,
+ "wall": "auto",
+ "thr": 0.001,
+ "r_start": 0.001866222480731298,
+ "rounds": [
+  {
+   "round": 0,
+   "r_after_detect": 0.00142647921475007,
+   "wall_share": 0.1356624786023011,
+   "n_chatter_cells": 4941,
+   "n_chatter_pairs": 28990,
+   "per_comp": [
+    4867,
+    4862,
+    4874,
+    4900,
+    4769,
+    4718
+   ],
+   "ptp_p50": 3.500186407913403,
+   "ptp_p99": 11.265491725149866,
+   "window": 25,
+   "mode": "branch",
+   "fail": "NaN in frozen LTS"
+  }
+ ],
+ "r_final_frozen": NaN,
+ "r_final_exact": NaN,
+ "wall_s": 24.8232526339998,
+ "peak_mb": 449.90234375
+}

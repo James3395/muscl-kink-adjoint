@@ -1,0 +1,15 @@
+{
+ "minmod": {
+  "nx": 256,
+  "cells": 65536,
+  "nnz": 5029514,
+  "fill": 290077155,
+  "t_exp": 1.6636959930001467,
+  "t_jac": 5.519003370999599,
+  "t_csr": 0.26791186399987055,
+  "t_lu": 67.71299449900016,
+  "t_solve": 0.32081141299931915,
+  "mem_mb": 6598.2734375,
+  "note": "measured; vanleer 256^2 was aborted because the LU fill extrapolates to ~4.4e8 entries (>8 GB) on a 10 GB box"
+ }
+}

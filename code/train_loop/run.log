@@ -1,0 +1,21 @@
+reference solve: |R|=2.16e-14 nit=3 U in [0.6426,0.9876]
+  tangent alignment seed 20261215: rel_K=1.31 dU_rel(theta)=[0.0055 0.0056 0.0025 0.0042] dU_rel(random) median 0.052
+  tangent alignment seed 20261216: rel_K=1.23 dU_rel(theta)=[0.0091 0.0061 0.0073 0.0046] dU_rel(random) median 0.062
+  tangent alignment seed 20261217: rel_K=1.15 dU_rel(theta)=[0.0079 0.0044 0.0061 0.0039] dU_rel(random) median 0.060
+  global seed 20261215 exact  J0=8.2734e-02 J=1.8604e-02 cos_min=1.000000 max_rel=2.12e-03 switches=13 marginal=0
+  global seed 20261215 frozen J0=8.2734e-02 J=1.8602e-02 cos_min=1.000000 max_rel=2.12e-03 switches=13 marginal=0
+  global seed 20261216 exact  J0=4.1608e-03 J=2.7941e-04 cos_min=0.999995 max_rel=3.48e-03 switches=6 marginal=0
+  global seed 20261216 frozen J0=4.1608e-03 J=2.7989e-04 cos_min=0.999995 max_rel=3.50e-03 switches=6 marginal=0
+  global seed 20261217 exact  J0=3.2784e-03 J=1.3113e-04 cos_min=0.999999 max_rel=1.34e-03 switches=5 marginal=0
+  global seed 20261217 frozen J0=3.2784e-03 J=1.3113e-04 cos_min=0.999999 max_rel=1.35e-03 switches=5 marginal=0
+  global FD rel.err at theta0: exact 5.13e-10  noevt 5.13e-10  frozen 2.12e-03
+  global FD rel.err at theta1: exact 3.39e-10  noevt 3.39e-10  frozen 9.24e-04
+  local  seed 20261215 exact  J0=4.4220e-02 J=1.0111e-02 cos_min=1.000000 max_rel=3.58e-03 switches=13 marginal=0
+  local  seed 20261215 frozen J0=4.4220e-02 J=1.0109e-02 cos_min=1.000000 max_rel=3.58e-03 switches=13 marginal=0
+  local  seed 20261216 exact  J0=2.1381e-03 J=1.2921e-04 cos_min=0.999994 max_rel=5.52e-03 switches=6 marginal=0
+  local  seed 20261216 frozen J0=2.1381e-03 J=1.2933e-04 cos_min=0.999994 max_rel=5.50e-03 switches=6 marginal=0
+  local  seed 20261217 exact  J0=1.8581e-03 J=9.9387e-05 cos_min=0.999998 max_rel=3.17e-03 switches=5 marginal=0
+  local  seed 20261217 frozen J0=1.8581e-03 J=9.9319e-05 cos_min=0.999998 max_rel=3.17e-03 switches=5 marginal=0
+  local  FD rel.err at theta0: exact 3.95e-10  noevt 3.95e-10  frozen 3.58e-03
+  local  FD rel.err at theta1: exact 2.97e-10  noevt 2.97e-10  frozen 1.63e-03
+wall 4.8 s

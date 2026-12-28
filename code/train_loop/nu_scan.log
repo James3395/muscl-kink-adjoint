@@ -1,0 +1,6 @@
+nu=2.5e-03 |R|=9.0e-14 kink1e8=198 kink1e3=225 interior= 31 fp=NO(60) drop=1.24e-04 wrong=7.51e-03 tan+=7.76e-03 tan-=1.32e-03 asym=2.5e-04
+nu=5.0e-03 |R|=1.1e-13 kink1e8=156 kink1e3=204 interior= 51 fp=ok(3) drop=8.45e-05 wrong=1.29e-04 tan+=6.51e-05 tan-=7.23e-05 asym=1.9e-04
+nu=1.0e-02 |R|=1.6e-13 kink1e8= 90 kink1e3=172 interior= 83 fp=ok(2) drop=3.75e-05 wrong=3.84e-05 tan+=3.67e-05 tan-=3.75e-05 asym=7.5e-05
+nu=2.0e-02 |R|=2.8e-13 kink1e8=  1 kink1e3=123 interior=127 fp=ok(2) drop=2.20e-05 wrong=2.20e-05 tan+=2.20e-05 tan-=2.20e-05 asym=4.4e-05
+nu=5.0e-02 |R|=5.8e-13 kink1e8=  1 kink1e3= 27 interior=127 fp=ok(2) drop=1.17e-05 wrong=1.17e-05 tan+=1.17e-05 tan-=1.17e-05 asym=2.3e-05
+wrote /workspace/train_loop/results/nu_scan.json

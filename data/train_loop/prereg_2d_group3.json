@@ -1,0 +1,35 @@
+{
+  "protocol": "group 3: same as group 2 but smaller displacement and a theta homotopy",
+  "written_before_run": true,
+  "purpose": "test whether the group-2 failure was the displacement magnitude, keeping every other definition fixed",
+  "inherits": "prereg_2d_group2.json (grid, 6-parameter closure, localised objective, seeds, lr, steps, criteria)",
+  "grid": {"nx": 24, "ny": 12, "pe": 3.0, "limiter": "vl", "y": "periodic"},
+  "closure": {
+    "n_theta": 6,
+    "theta_ref": [0.5, 0.4, 0.8, 0.4, 0.3, 0.2],
+    "theta0": "theta_ref + d, with d = 0.15 * u/|u| and u = 0.3 * N(0, I_6) drawn from default_rng(seed); i.e. the group-2 direction, displacement norm 0.15 instead of 0.3*sqrt(6)=0.735"
+  },
+  "objective": {
+    "type": "localised (unchanged from group 2)",
+    "support": "the 8 cells with the smallest |r_min| at theta_ref",
+    "weights": "w_i = 1/(dx * 8) on the support",
+    "u_obs": "state at theta_ref plus 0.05*exp(-((x-0.45)/0.40)^2)",
+    "gamma": 1e-4
+  },
+  "homotopy": {
+    "part_of_protocol": true,
+    "path": "theta(t) = t * theta0, t = 0, 0.25, 0.5, 0.75, 1",
+    "start": "the converged state at theta = 0, obtained from the all-ones initial guess",
+    "warm_start": "each level starts from the previous level's converged state",
+    "failure": "if any level does not reach |R|_inf <= 1e-12, stop there and record the level, residual and iteration count; the group is then discarded under c1"
+  },
+  "optimiser": {"name": "Adam + backtracking (unchanged)", "lr": 0.005, "steps": 25,
+                "backtracking": "a in {1,...,1/32}: accept the largest a with |R|_inf <= 1e-12 and J not increasing; otherwise reject the step"},
+  "seeds": [20261215, 20261217, 20261218],
+  "criteria": {
+    "c1": "|R|_inf <= 1e-12 at every accepted theta (including the 5 homotopy levels)",
+    "c2": "accepted >= 20 of 25",
+    "c3": "|g_exact - g_FD|/|g_FD| <= 1e-8 at the exact endpoint, central difference s = 1e-5"
+  },
+  "discard_rule": "if ANY seed fails ANY of c1/c2/c3 the whole group is discarded; no seed substitution, no step-size change, no objective change, no change of the homotopy schedule"
+}
